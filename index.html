@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shota Yamada, M.D. | 山田翔大</title>
+<meta name="description" content="山田翔大 (Shota Yamada) — 泌尿器科医・腎移植外科。長崎大学病院 泌尿器科・腎移植外科。業績・学会発表の一覧。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c151c;
+  --bg-soft:#101d26;
+  --card:#131f28;
+  --ink:#edf2f4;
+  --ink-soft:#a9b6be;
+  --ink-faint:#647680;
+  --hero-ink:#0b1218;
+  --accent:#2fc4bf;
+  --accent-deep:#7fdcd6;
+  --accent-soft:rgba(47,196,191,.14);
+  --gold:#d4af37;
+  --line:rgba(255,255,255,.12);
+  --line-dark:rgba(255,255,255,.18);
+  --shadow:0 2px 8px rgba(0,0,0,.3),0 16px 40px rgba(0,0,0,.35);
+  --sans:'Inter','Noto Sans JP',sans-serif;
+  --serif:'Cormorant Garamond','Noto Serif JP',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background-color:var(--bg);background-image:
+  radial-gradient(1100px 640px at 88% 0%, rgba(23,179,174,.10), transparent 60%),
+  radial-gradient(900px 560px at 0% 38%, rgba(23,179,174,.05), transparent 60%),
+  radial-gradient(900px 560px at 95% 78%, rgba(201,162,39,.045), transparent 60%);
+  color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(47,196,191,.35)}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
+nav.scrolled{background:rgba(11,18,24,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-dark)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:0 28px;height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:var(--serif);font-size:1.25rem;font-weight:600;color:#fff;text-decoration:none;letter-spacing:.04em}
+.nav-logo span{color:#6fd3cd}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{display:block;padding:8px 15px;font-size:.82rem;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.82);text-decoration:none;border-radius:999px;transition:.2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.12)}
+.nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:none;border:none;cursor:pointer;padding:10px}
+.nav-burger span{display:block;height:2px;background:#fff;border-radius:2px;transition:.3s}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger.open span:nth-child(2){opacity:0}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:720px){
+  .nav-burger{display:flex}
+  .nav-links{position:fixed;top:68px;left:0;right:0;display:none;flex-direction:column;gap:2px;background:rgba(11,18,24,.96);backdrop-filter:blur(14px);padding:16px 28px 26px;border-bottom:1px solid var(--line-dark)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 8px;font-size:.95rem;border-radius:10px}
+  nav.menu-open{background:rgba(11,18,24,.96);border-bottom-color:var(--line-dark)}
+}
+
+/* ---------- hero ---------- */
+header{position:relative;min-height:clamp(480px,72svh,720px);display:flex;align-items:center;color:#fff;isolation:isolate;overflow:hidden;background:
+  radial-gradient(900px 520px at 88% 8%, rgba(15,140,138,.28), transparent 62%),
+  radial-gradient(760px 420px at 4% 96%, rgba(111,211,205,.1), transparent 60%),
+  linear-gradient(140deg,#0b1218 0%,#101d26 55%,#0d2730 100%)}
+header::before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(23,179,174,.3),transparent 65%);top:-140px;right:-100px;animation:drift 10s ease-in-out infinite alternate;z-index:0}
+header::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.14),transparent 65%);bottom:-120px;left:-80px;animation:drift 13s ease-in-out infinite alternate-reverse;z-index:0}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(28px,22px)}}
+.hero{position:relative;z-index:1;max-width:1120px;width:100%;margin:0 auto;padding:130px 28px 90px;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero-photo-wrap{justify-self:end;width:100%;max-width:480px;position:relative}
+.hero-photo-wrap::before{content:"";position:absolute;top:-26px;right:-26px;width:110px;height:110px;border:1.5px dashed rgba(111,211,205,.5);border-radius:50%;z-index:0}
+.hero-photo-wrap::after{content:"";position:absolute;bottom:16px;left:-20px;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,rgba(23,179,174,.55),rgba(127,220,214,.25));filter:blur(2px);z-index:0}
+.hero-photo{border-radius:18px;overflow:hidden;transform:rotate(2deg);border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 70px rgba(0,0,0,.45);transition:transform .4s ease}
+.hero-photo:hover{transform:rotate(0deg) scale(1.02)}
+.hero-photo img{width:100%;display:block}
+.hero-photo-cap{margin-top:16px;text-align:right;font-family:var(--serif);font-style:italic;font-size:.85rem;letter-spacing:.12em;color:rgba(255,255,255,.5)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:44px;padding-top:120px}.hero-photo-wrap{justify-self:center;max-width:520px}}
+.hero-kicker{display:flex;align-items:center;gap:14px;font-size:.76rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#7fdcd6;margin-bottom:26px}
+.hero-kicker::before{content:"";width:44px;height:1px;background:#7fdcd6}
+h1{font-family:var(--serif);font-size:clamp(2.6rem,6.5vw,4.4rem);font-weight:600;letter-spacing:.02em;line-height:1.08;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero-en{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.6vw,1.6rem);color:rgba(255,255,255,.85);margin-top:10px;letter-spacing:.05em}
+.hero-sub{margin-top:24px;font-size:1rem;color:rgba(255,255,255,.78);max-width:520px;font-weight:400}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tag{font-size:.8rem;font-weight:500;letter-spacing:.06em;color:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.35);padding:6px 18px;border-radius:999px;backdrop-filter:blur(4px)}
+.hero-cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600;letter-spacing:.04em;text-decoration:none;padding:13px 30px;border-radius:999px;transition:.25s}
+.btn-primary{background:linear-gradient(120deg,#17b3ae,#7fdcd6);color:#062a2c;box-shadow:0 10px 26px rgba(23,179,174,.35)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.hero-scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.55);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase}
+.hero-scroll::after{content:"";width:1px;height:42px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:drip 2.2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:720px){.hero-scroll{display:none}}
+
+/* ---------- layout ---------- */
+main{max-width:1120px;margin:0 auto;padding:0 28px}
+section{padding:96px 0;border-bottom:1px solid var(--line);position:relative}
+section:last-of-type{border-bottom:none}
+.sec-ghost{position:absolute;top:38px;right:-10px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(3.4rem,9vw,7rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(111,211,205,.2);pointer-events:none;user-select:none;white-space:nowrap;z-index:0}
+section > *:not(.sec-ghost){position:relative;z-index:1}
+.sec-head{display:flex;align-items:baseline;gap:22px;margin-bottom:52px}
+.sec-num{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--accent);letter-spacing:.05em;flex-shrink:0}
+.sec-title-wrap{flex:1}
+.sec-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px}
+h2{font-family:var(--serif);font-size:clamp(2rem,4.2vw,2.9rem);font-weight:600;letter-spacing:.02em;line-height:1.15}
+.sec-lede{color:var(--ink-soft);margin-top:14px;max-width:660px}
+
+/* ---------- about / business card ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.about-text{color:var(--ink-soft);max-width:560px}
+.about-hobby{margin-top:30px}
+.about-hobby-label{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:12px}
+.about-hobby-tags{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;font-weight:500;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 18px}
+.chip-license{border-color:var(--accent);color:var(--accent-deep);font-weight:600}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:44px}}
+.bcard-wrap{perspective:1400px;max-width:440px;margin:0 auto}
+.bcard{position:relative;width:100%;aspect-ratio:1.65;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.25,.75,.25,1);outline:none}
+.bcard.flipped{transform:rotateY(180deg)}
+.bcard:focus-visible{filter:drop-shadow(0 0 0 3px var(--accent-soft))}
+.bcard-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 48px rgba(18,24,31,.18)}
+.bcard-front{background:linear-gradient(160deg,#ffffff 0%,#f7f5ef 100%);border:1px solid rgba(255,255,255,.3);color:#12181f}
+.bcard-front .bcard-affil{color:#52606d}
+.bcard-front .bcard-role{color:#52606d}
+.bcard-front .bcard-bottom{color:#9aa5b1}
+.bcard-front .bcard-mono{color:#0f8c8a}
+.bcard-front .bcard-line{background:#0f8c8a}
+.bcard-back{background:linear-gradient(150deg,#0b1218 0%,#14232d 70%,#1a3038 100%);color:#fff;transform:rotateY(180deg)}
+.bcard-top{display:flex;justify-content:space-between;align-items:flex-start}
+.bcard-mono{font-family:var(--serif);font-style:italic;font-size:1.25rem;font-weight:600;color:var(--accent);letter-spacing:.04em}
+.bcard-back .bcard-mono{color:#6fd3cd}
+.bcard-affil{font-size:.68rem;line-height:1.5;text-align:right;color:var(--ink-soft);letter-spacing:.04em}
+.bcard-back .bcard-affil{color:rgba(255,255,255,.65)}
+.bcard-name{font-family:var(--serif);font-size:clamp(1.6rem,3.6vw,2.1rem);font-weight:600;letter-spacing:.06em;line-height:1.2}
+.bcard-role{font-size:.76rem;font-weight:500;letter-spacing:.1em;color:var(--ink-soft);margin-top:6px}
+.bcard-back .bcard-role{color:rgba(255,255,255,.72)}
+.bcard-bottom{display:flex;align-items:center;gap:12px;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
+.bcard-back .bcard-bottom{color:rgba(255,255,255,.45)}
+.bcard-line{flex-shrink:0;width:34px;height:1px;background:var(--accent)}
+.bcard-back .bcard-line{background:#6fd3cd}
+.bcard-hint{text-align:center;margin-top:16px;font-size:.74rem;letter-spacing:.08em;color:var(--ink-faint)}
+
+/* ---------- stats strip ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;background:linear-gradient(120deg,#0b1218 0%,#0e333c 55%,#12666a 115%);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:40px 18px;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.stat{padding:0 8px;text-align:center;position:relative}
+.stat+.stat::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.16)}
+.stat-num{font-family:var(--sans);font-size:3rem;font-weight:700;color:#fff;line-height:1;letter-spacing:-.02em;font-variant-numeric:lining-nums}
+.stat-num i{font-family:var(--serif);font-style:italic;font-size:1.25rem;font-weight:500;color:#7fdcd6;margin-left:8px;letter-spacing:.04em}
+.stat-label{margin-top:12px;font-size:.82rem;font-weight:500;letter-spacing:.04em;color:rgba(255,255,255,.68)}
+@media(max-width:640px){.stats{grid-template-columns:1fr;gap:26px;padding:34px 22px}.stat+.stat::before{left:20%;right:20%;top:-13px;bottom:auto;width:auto;height:1px}}
+
+/* ---------- career ---------- */
+.career-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+@media(max-width:820px){.career-grid{grid-template-columns:1fr;gap:48px}}
+.career-col h3{font-size:.78rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:8px}
+.timeline{border-top:1px solid var(--line)}
+.tl-item{display:flex;gap:26px;padding:22px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.tl-item:hover{background:rgba(255,255,255,.04)}
+.tl-date{flex-shrink:0;width:130px;font-size:.8rem;font-weight:600;letter-spacing:.05em;color:var(--ink-faint);padding-top:3px}
+.tl-title{font-weight:600;font-size:1rem}
+.tl-desc{font-size:.86rem;color:var(--ink-soft)}
+.tl-now{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.1em;color:var(--accent-deep);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-left:10px;vertical-align:middle}
+@media(max-width:520px){.tl-item{flex-direction:column;gap:2px}.tl-date{width:auto}}
+
+/* ---------- publications ---------- */
+.pub-group{margin-bottom:56px}
+.pub-group:last-child{margin-bottom:0}
+.pub-group-title{font-size:.78rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent-deep);margin-bottom:8px}
+.pub-list{border-top:1px solid var(--line);counter-reset:pub}
+.pub-row{display:flex;gap:28px;padding:26px 4px;border-bottom:1px solid var(--line);counter-increment:pub;transition:background .2s,padding .2s;position:relative}
+.pub-row::after{content:"";position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(var(--accent),#7fdcd6);transition:width .25s}
+.pub-row:hover{background:rgba(255,255,255,.04);padding-left:18px}
+.pub-row:hover::after{width:3px}
+.pub-no{flex-shrink:0;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink-faint);width:38px;padding-top:2px}
+.pub-no::before{content:counter(pub,decimal-leading-zero)}
+.pub-body{flex:1}
+.pub-title{font-weight:600;font-size:1.02rem;line-height:1.55}
+.pub-meta{margin-top:7px;font-size:.86rem;color:var(--ink-soft)}
+.pub-meta em{font-style:italic}
+.author-me{color:var(--accent-deep);font-weight:600}
+.pub-side{flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.pub-year{font-family:var(--sans);font-size:1.02rem;font-weight:700;color:var(--ink);letter-spacing:.03em;font-variant-numeric:lining-nums}
+.badge{font-size:.68rem;font-weight:600;letter-spacing:.08em;padding:3px 12px;border-radius:999px;white-space:nowrap}
+.badge-first{background:var(--ink);color:#fff}
+.badge-journal{border:1px solid var(--line);color:var(--ink-soft);background:transparent}
+.badge-symp{background:linear-gradient(120deg,#b8922a,#dcbb55);color:#fff}
+@media(max-width:640px){.pub-row{flex-wrap:wrap;gap:12px}.pub-side{flex-direction:row;align-items:center;width:100%;justify-content:flex-start;order:3;padding-left:66px}.pub-no{width:38px}}
+
+/* ---------- presentations ---------- */
+.pres-list{border-top:1px solid var(--line)}
+.pres-row{display:flex;gap:28px;padding:24px 4px;border-bottom:1px solid var(--line);transition:background .2s,padding .2s;position:relative}
+.pres-row::after{content:"";position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(var(--accent),#7fdcd6);transition:width .25s}
+.pres-row:hover{background:rgba(255,255,255,.04);padding-left:18px}
+.pres-row:hover::after{width:3px}
+.pres-when{flex-shrink:0;width:96px}
+.pres-when .y{font-family:var(--sans);font-size:1.08rem;font-weight:700;line-height:1.4;letter-spacing:.03em;font-variant-numeric:lining-nums}
+.pres-when .m{display:block;font-size:.7rem;font-weight:600;letter-spacing:.22em;color:var(--accent);text-transform:uppercase}
+.pres-body{flex:1}
+.pres-title{font-weight:600;font-size:1rem;line-height:1.55}
+.pres-meta{margin-top:5px;font-size:.84rem;color:var(--ink-soft)}
+.pres-flag{flex-shrink:0;align-self:center}
+@media(max-width:640px){.pres-row{flex-wrap:wrap;gap:10px}.pres-when{display:flex;gap:10px;align-items:baseline;width:100%}.pres-flag{align-self:flex-start;padding-left:0}}
+
+/* ---------- memberships ---------- */
+.member-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.member-item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;font-weight:600;font-size:.95rem;transition:.25s}
+.member-item:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:rgba(127,220,214,.4)}
+.member-item::before{content:"";flex-shrink:0;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+
+/* ---------- links ---------- */
+.link-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:640px}
+.link-card{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px;text-decoration:none;color:var(--ink);transition:.25s}
+.link-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:rgba(127,220,214,.4)}
+.link-icon{flex-shrink:0;width:46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:1.25rem}
+.link-title{font-weight:600}
+.link-desc{font-size:.82rem;color:var(--ink-soft)}
+.link-arrow{margin-left:auto;color:var(--accent);font-size:1.1rem;transition:.2s}
+.link-card:hover .link-arrow{transform:translateX(4px)}
+
+/* ---------- footer ---------- */
+footer{background:var(--hero-ink);color:rgba(255,255,255,.75);margin-top:0;position:relative}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),#7fdcd6 45%,var(--gold))}
+.foot-inner{max-width:1120px;margin:0 auto;padding:56px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-name{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:#fff;letter-spacing:.04em}
+.foot-name span{color:#6fd3cd}
+.foot-copy{font-size:.78rem;color:rgba(255,255,255,.4);letter-spacing:.05em}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top">S.<span>Yamada</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#presentations">Presentations</a></li>
+      <li><a href="#memberships">Memberships</a></li>
+      <li><a href="#links">Links</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="メニュー" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="hero">
+    <div class="hero-text">
+      <div class="hero-kicker">Urologist / Kidney Transplant Surgeon</div>
+      <h1>山田 翔大</h1>
+      <div class="hero-en">Shota Yamada, M.D.</div>
+      <p class="hero-sub">泌尿器科医。腎移植を中心に、泌尿器悪性腫瘍の診療・臨床研究に取り組んでいます。長崎大学病院 泌尿器科・腎移植外科 所属。</p>
+      <div class="hero-tags">
+        <span class="tag">腎移植</span>
+        <span class="tag">泌尿器腫瘍</span>
+        <span class="tag">臨床研究</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#publications">業績を見る</a>
+        <a class="btn btn-ghost" href="https://researchmap.jp/shota-yamada-jp" target="_blank" rel="noopener">researchmap ↗</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo"><img src="hero.jpg" alt="山田翔大 — 長崎の海にて操船中"></div>
+      <div class="hero-photo-cap">Nagasaki, Japan</div>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</header>
+
+<main>
+
+<section id="about" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Profile</div>
+  <div class="sec-head">
+    <div class="sec-num">01</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">About</div>
+      <h2>プロフィール</h2>
+    </div>
+  </div>
+  <div class="about-grid">
+    <div>
+      <p class="about-text">宮崎県出身。宮崎西高校を経て、2020年 長崎大学医学部卒業。初期研修ののち泌尿器科医として研鑽を積み、現在は長崎大学病院 泌尿器科・腎移植外科にて、腎移植および泌尿器悪性腫瘍の診療と臨床研究に従事。大学院（長崎大学 医歯薬学総合研究科）では内臓機能生理学教室にて基礎研究にも取り組んでいます。</p>
+      <div class="about-hobby">
+        <div class="about-hobby-label">Interests — 趣味</div>
+        <div class="about-hobby-tags">
+          <span class="chip">🎣 釣り（エギング・船釣り）</span>
+          <span class="chip">🎸 ライブ</span>
+          <span class="chip chip-license">一級小型船舶操縦士</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="bcard-wrap">
+        <div class="bcard" id="bcard" role="button" tabindex="0" aria-label="名刺を裏返す">
+          <div class="bcard-face bcard-front">
+            <div class="bcard-top">
+              <div class="bcard-mono">S.Y</div>
+              <div class="bcard-affil">長崎大学病院<br>泌尿器科・腎移植外科</div>
+            </div>
+            <div class="bcard-center">
+              <div class="bcard-name">山田 翔大</div>
+              <div class="bcard-role">医師｜泌尿器科・腎移植</div>
+            </div>
+            <div class="bcard-bottom">
+              <span class="bcard-line"></span>
+              <span>Nagasaki University Hospital</span>
+            </div>
+          </div>
+          <div class="bcard-face bcard-back">
+            <div class="bcard-top">
+              <div class="bcard-mono">S.Y</div>
+              <div class="bcard-affil">Department of Urology &amp;<br>Renal Transplantation</div>
+            </div>
+            <div class="bcard-center">
+              <div class="bcard-name">Shota Yamada, M.D.</div>
+              <div class="bcard-role">Urologist / Kidney Transplant Surgeon</div>
+            </div>
+            <div class="bcard-bottom">
+              <span class="bcard-line"></span>
+              <span>Nagasaki University Hospital, Japan</span>
+            </div>
+          </div>
+        </div>
+        <div class="bcard-hint">— クリックで裏返せます｜Click to flip —</div>
+      </div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">6<i>papers</i></div><div class="stat-label">学術論文（筆頭・責任著者 3編）</div></div>
+    <div class="stat"><div class="stat-num">10<i>talks</i></div><div class="stat-label">学会発表</div></div>
+    <div class="stat"><div class="stat-num">1<i>symposium</i></div><div class="stat-label">シンポジウム発表</div></div>
+  </div>
+</section>
+
+<section id="career" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Career</div>
+  <div class="sec-head">
+    <div class="sec-num">02</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">Career</div>
+      <h2>経歴</h2>
+    </div>
+  </div>
+  <div class="career-grid">
+    <div class="career-col">
+      <h3>Experience — 職歴</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2024.6 —</div>
+          <div>
+            <div class="tl-title">長崎大学病院 泌尿器科・腎移植外科<span class="tl-now">現職</span></div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2023.4 — 2024.5</div>
+          <div><div class="tl-title">佐世保市総合医療センター 泌尿器科</div></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2022.4 — 2023.3</div>
+          <div><div class="tl-title">長崎大学病院 泌尿器科・腎移植外科</div></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2020.4 — 2022.3</div>
+          <div>
+            <div class="tl-title">長崎みなとメディカルセンター</div>
+            <div class="tl-desc">初期研修医</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="career-col">
+      <h3>Education — 学歴</h3>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2023.4 —</div>
+          <div>
+            <div class="tl-title">長崎大学大学院 医歯薬学総合研究科<span class="tl-now">在学中</span></div>
+            <div class="tl-desc">医療科学専攻</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2014.4 — 2020.3</div>
+          <div><div class="tl-title">長崎大学 医学部医学科</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Publications</div>
+  <div class="sec-head">
+    <div class="sec-num">03</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">Publications</div>
+      <h2>学術論文</h2>
+    </div>
+  </div>
+
+  <div class="pub-group">
+    <div class="pub-group-title">First / Corresponding Author — 筆頭・責任著者</div>
+    <div class="pub-list">
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">Successful Treatment of Paranasal Sinus Metastasis From Renal Cell Carcinoma With Immune Checkpoint Inhibitors and Radiotherapy: A Case Report.</div>
+          <div class="pub-meta"><span class="author-me">Yamada S</span>, Imamura R, et al. <em>IJU Case Reports</em>, 9(2), e70156.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2026</div><span class="badge badge-journal">IJU Case Reports</span></div>
+      </div>
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">Successful Treatment of Granulocyte Colony-Stimulating Factor-Related Aortitis in Prostate Cancer.</div>
+          <div class="pub-meta"><span class="author-me">Yamada S</span>, Imamura R, et al. <em>IJU Case Reports</em>, 9(2), e70110.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2026</div><span class="badge badge-journal">IJU Case Reports</span></div>
+      </div>
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">膀胱原発小細胞癌の1例</div>
+          <div class="pub-meta"><span class="author-me">山田翔大</span>, 今村亮一, 他. <em>西日本泌尿器科雑誌</em>, 86(4), 250–254.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2024</div><span class="badge badge-journal">西日本泌尿器科雑誌</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-group">
+    <div class="pub-group-title">Co-author — 共著</div>
+    <div class="pub-list">
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">A case report of extra-abdominal desmoid tumor after kidney transplantation.</div>
+          <div class="pub-meta">Matsuda T, <span class="author-me">Yamada S</span>, Imamura R, et al. <em>IJU Case Reports</em>, 8(2), 142–145.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2025</div><span class="badge badge-journal">IJU Case Reports</span></div>
+      </div>
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">尿膜管由来の小細胞神経内分泌癌の1例</div>
+          <div class="pub-meta">本多弘幸, <span class="author-me">山田翔大</span>, 今村亮一, 他. <em>西日本泌尿器科雑誌</em>, 86(2), 56–62.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2023</div><span class="badge badge-journal">西日本泌尿器科雑誌</span></div>
+      </div>
+      <div class="pub-row">
+        <div class="pub-no"></div>
+        <div class="pub-body">
+          <div class="pub-title">Partial penectomy for severe penile ulceration caused by cholesterol crystal embolization.</div>
+          <div class="pub-meta">Matsushima T, <span class="author-me">Yamada S</span>, Imamura R, et al. <em>IJU Case Reports</em>, 6(6), 394–397.</div>
+        </div>
+        <div class="pub-side"><div class="pub-year">2023</div><span class="badge badge-journal">IJU Case Reports</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="presentations" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Talks</div>
+  <div class="sec-head">
+    <div class="sec-num">04</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">Presentations</div>
+      <h2>学会発表</h2>
+    </div>
+  </div>
+  <div class="pres-list">
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2026</span><span class="m">Jun</span></div>
+      <div class="pres-body">
+        <div class="pres-title">当院におけるカフ型カテーテルの治療成績</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第41回腎移植・血管外科研究会</div>
+      </div>
+      <div class="pres-flag"><span class="badge badge-symp">Symposium</span></div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2026</span><span class="m">Feb</span></div>
+      <div class="pres-body">
+        <div class="pres-title">術前内臓脂肪指数およびBMIの移植後腎機能への影響に関する検討</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第59回日本臨床移植学会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2025</span><span class="m">Nov</span></div>
+      <div class="pres-body">
+        <div class="pres-title">腎移植後骨粗鬆症に対するビスホスホネート製剤の臨床的効果に関する検討</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第77回西日本泌尿器科学会総会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2025</span><span class="m">Oct</span></div>
+      <div class="pres-body">
+        <div class="pres-title">当院における腎移植後患者の骨密度と関連因子の検討</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第61回日本移植学会総会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2025</span><span class="m">Jun</span></div>
+      <div class="pres-body">
+        <div class="pres-title">HIV陽性慢性腎臓病に対する先行的腎移植の1例</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第40回腎移植・血管外科研究会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2025</span><span class="m">Feb</span></div>
+      <div class="pres-body">
+        <div class="pres-title">当院における腎移植後透析再導入例に関する検討</div>
+        <div class="pres-meta">山田翔大, 今村亮一, 他. 第58回日本臨床腎移植学会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2024</span><span class="m">Jun</span></div>
+      <div class="pres-body">
+        <div class="pres-title">Pegfilgrastimにより大動脈炎を発症した前立腺癌の1例</div>
+        <div class="pres-meta">山田翔大, 古川正隆, 他. 第102回長崎泌尿器科学会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2023</span><span class="m">Jun</span></div>
+      <div class="pres-body">
+        <div class="pres-title">進行性尿路上皮癌に対するエンホルツマブ・ベドチンの初期経験</div>
+        <div class="pres-meta">山田翔大, 古川正隆, 他. 第100回長崎泌尿器科学会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2022</span><span class="m">Jun</span></div>
+      <div class="pres-body">
+        <div class="pres-title">腎がん術後13年目に蝶形骨洞転移をきたした1例</div>
+        <div class="pres-meta">山田翔大, 宮田康好, 他. 第98回長崎泌尿器科学会</div>
+      </div>
+    </div>
+    <div class="pres-row">
+      <div class="pres-when"><span class="y">2021</span><span class="m">Dec</span></div>
+      <div class="pres-body">
+        <div class="pres-title">急速に増大した両側腎結石の1例</div>
+        <div class="pres-meta">山田翔大, 渡辺淳一, 他. 第97回長崎泌尿器科学会</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="memberships" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Societies</div>
+  <div class="sec-head">
+    <div class="sec-num">05</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">Memberships</div>
+      <h2>所属学会</h2>
+    </div>
+  </div>
+  <div class="member-grid">
+    <div class="member-item">日本泌尿器科学会</div>
+    <div class="member-item">西日本泌尿器科学会</div>
+    <div class="member-item">日本泌尿器腫瘍学会</div>
+    <div class="member-item">日本移植学会</div>
+    <div class="member-item">日本臨床腎移植学会</div>
+    <div class="member-item">日本透析学会</div>
+    <div class="member-item">腎移植・血管外科研究会</div>
+  </div>
+</section>
+
+<section id="links" class="reveal">
+  <div class="sec-ghost" aria-hidden="true">Links</div>
+  <div class="sec-head">
+    <div class="sec-num">06</div>
+    <div class="sec-title-wrap">
+      <div class="sec-eyebrow">Links</div>
+      <h2>リンク</h2>
+    </div>
+  </div>
+  <div class="link-cards">
+    <a class="link-card" href="https://researchmap.jp/shota-yamada-jp" target="_blank" rel="noopener">
+      <div class="link-icon">🔬</div>
+      <div>
+        <div class="link-title">researchmap</div>
+        <div class="link-desc">研究者プロフィール・業績一覧</div>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-name">Shota <span>Yamada</span>, M.D.</div>
+    <div class="foot-copy">© 2026 Shota Yamada. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+const closeMenu = () => {
+  burger.classList.remove('open');
+  navLinks.classList.remove('open');
+  nav.classList.remove('menu-open');
+  burger.setAttribute('aria-expanded','false');
+};
+burger.addEventListener('click', () => {
+  const opened = navLinks.classList.toggle('open');
+  burger.classList.toggle('open', opened);
+  nav.classList.toggle('menu-open', opened);
+  burger.setAttribute('aria-expanded', opened);
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+const bcard = document.getElementById('bcard');
+bcard.addEventListener('click', () => bcard.classList.toggle('flipped'));
+bcard.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); bcard.classList.toggle('flipped'); }
+});
+
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); obs.unobserve(e.target);} });
+},{threshold:0.06});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
