@@ -82,12 +82,28 @@ h1{font-family:var(--serif);font-size:clamp(2.6rem,6.5vw,4.4rem);font-weight:600
 .hero-sub{margin-top:24px;font-size:1rem;color:rgba(255,255,255,.78);max-width:520px;font-weight:400}
 .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .tag{font-size:.8rem;font-weight:500;letter-spacing:.06em;color:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.35);padding:6px 18px;border-radius:999px;backdrop-filter:blur(4px)}
-.hero-cta{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta{margin-top:38px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600;letter-spacing:.04em;text-decoration:none;padding:13px 30px;border-radius:999px;transition:.25s}
 .btn-primary{background:linear-gradient(120deg,#17b3ae,#7fdcd6);color:#062a2c;box-shadow:0 10px 26px rgba(23,179,174,.35)}
 .btn-primary:hover{filter:brightness(1.08);transform:translateY(-2px)}
 .btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.5)}
 .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.tarot-invite{display:flex;flex-direction:column;align-items:center;gap:9px;text-decoration:none;align-self:center;margin-left:10px;animation:tarot-float 3.8s ease-in-out infinite}
+@keyframes tarot-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.tarot-mini{width:92px;height:154px;position:relative;border-radius:9px;border:1px solid #d4af37;
+  background:linear-gradient(170deg,#1b1233 0%,#0f0a22 70%,#0a0718 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:10px 6px 9px;
+  transform:rotate(5deg);transition:transform .4s cubic-bezier(.22,1,.36,1),box-shadow .4s;
+  box-shadow:0 12px 28px rgba(0,0,0,.55),0 0 16px rgba(139,111,216,.22)}
+.tarot-mini::before{content:"";position:absolute;inset:5px;border:1px solid rgba(212,175,55,.45);border-radius:6px;pointer-events:none}
+.tarot-invite:hover .tarot-mini{transform:rotate(0deg) scale(1.06);
+  box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 30px rgba(212,175,55,.45)}
+.tm-num{font-family:var(--serif);font-size:.7rem;letter-spacing:.2em;color:#e8cd7a}
+.tm-art{font-size:2rem;filter:drop-shadow(0 0 10px rgba(139,111,216,.6))}
+.tm-name{font-family:var(--serif);font-size:.66rem;letter-spacing:.08em;color:#e8cd7a;text-align:center;line-height:1.4}
+.tm-name small{display:block;font-family:var(--sans);font-size:.5rem;color:#a99fc4;letter-spacing:.15em}
+.tarot-cap{font-size:.76rem;font-weight:500;color:#e8cd7a;letter-spacing:.14em;transition:.3s}
+.tarot-invite:hover .tarot-cap{text-shadow:0 0 12px rgba(212,175,55,.6)}
 .hero-scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.55);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase}
 .hero-scroll::after{content:"";width:1px;height:42px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:drip 2.2s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -243,6 +259,7 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
       <li><a href="#presentations">Presentations</a></li>
       <li><a href="#memberships">Memberships</a></li>
       <li><a href="#links">Links</a></li>
+      <li><a href="tarot.html">Tarot ✦</a></li>
     </ul>
     <button class="nav-burger" id="burger" aria-label="メニュー" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -265,6 +282,14 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
       <div class="hero-cta">
         <a class="btn btn-primary" href="#publications">業績を見る</a>
         <a class="btn btn-ghost" href="https://researchmap.jp/shota-yamada-jp" target="_blank" rel="noopener">researchmap ↗</a>
+        <a class="tarot-invite" href="tarot.html" aria-label="タロット占いページへ">
+          <span class="tarot-mini">
+            <span class="tm-num">XVII</span>
+            <span class="tm-art">⭐</span>
+            <span class="tm-name">The Star<small>タロット占い</small></span>
+          </span>
+          <span class="tarot-cap">✦ 占ってみる</span>
+        </a>
       </div>
     </div>
     <div class="hero-photo-wrap">
