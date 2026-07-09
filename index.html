@@ -104,6 +104,25 @@ h1{font-family:var(--serif);font-size:clamp(2.6rem,6.5vw,4.4rem);font-weight:600
 .tm-name small{display:block;font-family:var(--sans);font-size:.5rem;color:#a99fc4;letter-spacing:.15em}
 .tarot-cap{font-size:.76rem;font-weight:500;color:#e8cd7a;letter-spacing:.14em;transition:.3s}
 .tarot-invite:hover .tarot-cap{text-shadow:0 0 12px rgba(212,175,55,.6)}
+.invite-duo{display:flex;align-items:flex-end;gap:26px;align-self:center;margin-left:10px}
+.invite-duo .tarot-invite{margin-left:0}
+.tetris-invite{animation-delay:-1.9s}
+.tetris-mini{border-color:#ff8a5c;transform:rotate(-5deg);
+  background:linear-gradient(170deg,#131735 0%,#0d1024 70%,#0a0c1a 100%);
+  box-shadow:0 12px 28px rgba(0,0,0,.55),0 0 16px rgba(255,138,92,.2)}
+.tetris-mini::before{border-color:rgba(255,138,92,.4)}
+.tetris-invite:hover .tetris-mini{transform:rotate(0deg) scale(1.06);
+  box-shadow:0 18px 40px rgba(0,0,0,.6),0 0 30px rgba(255,138,92,.45)}
+.tt-num,.tt-name{color:#ffb08c}
+.tt-name small{color:#8b8aa3}
+.tt-art{display:grid;grid-template-columns:repeat(3,15px);grid-auto-rows:15px;gap:2px;justify-content:center;filter:drop-shadow(0 0 10px rgba(184,146,245,.55))}
+.tt-art i{background:#b892f5;border-radius:3px;box-shadow:inset 0 2px rgba(255,255,255,.35)}
+.tt-art i:nth-child(1){grid-column:2;grid-row:1}
+.tt-art i:nth-child(2){grid-column:1;grid-row:2}
+.tt-art i:nth-child(3){grid-column:2;grid-row:2}
+.tt-art i:nth-child(4){grid-column:3;grid-row:2}
+.tt-cap{color:#ffb08c}
+.tetris-invite:hover .tt-cap{text-shadow:0 0 12px rgba(255,138,92,.6)}
 .hero-scroll{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.55);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase}
 .hero-scroll::after{content:"";width:1px;height:42px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:drip 2.2s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
@@ -260,6 +279,7 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
       <li><a href="#memberships">Memberships</a></li>
       <li><a href="#links">Links</a></li>
       <li><a href="tarot.html">Tarot ✦</a></li>
+      <li><a href="tetris.html">Tetris 🕹</a></li>
     </ul>
     <button class="nav-burger" id="burger" aria-label="メニュー" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -282,6 +302,7 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
       <div class="hero-cta">
         <a class="btn btn-primary" href="#publications">業績を見る</a>
         <a class="btn btn-ghost" href="https://researchmap.jp/shota-yamada-jp" target="_blank" rel="noopener">researchmap ↗</a>
+        <div class="invite-duo">
         <a class="tarot-invite" href="tarot.html" aria-label="タロット占いページへ">
           <span class="tarot-mini">
             <span class="tm-num">XVII</span>
@@ -290,6 +311,15 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
           </span>
           <span class="tarot-cap">✦ 占ってみる</span>
         </a>
+        <a class="tarot-invite tetris-invite" href="tetris.html" aria-label="テトリスで遊ぶ">
+          <span class="tarot-mini tetris-mini">
+            <span class="tm-num tt-num">PLAY</span>
+            <span class="tt-art"><i></i><i></i><i></i><i></i></span>
+            <span class="tm-name tt-name">Tetris<small>テトリス</small></span>
+          </span>
+          <span class="tarot-cap tt-cap">🕹 遊んでみる</span>
+        </a>
+        </div>
       </div>
     </div>
     <div class="hero-photo-wrap">
